@@ -1,7 +1,7 @@
 # Math2Secure
 ### Mathematics Behind Cryptography & Cybersecurity
 
-- A genuine desire to help people with 9th grade/10th grade education to understand the mathematics behind Cybersecurity.
+- A desire to help people with 9th grade/10th grade education to understand the mathematics behind Cybersecurity.
 
 I believe mathematics is fundamental to securing our digital world. Yet many software engineers and cybersecurity professionals encounter cryptography through libraries, APIs, and algorithms without necessarily understanding the mathematical principles underneath.
 
